@@ -1,0 +1,35 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node & Frontend Build
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+*.local
+
+# Local Database & Uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+uploads/
+
+# Environment Secrets
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

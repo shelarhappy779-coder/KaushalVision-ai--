@@ -1,0 +1,68 @@
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#050B18] text-slate-100 font-sans;
+  }
+}
+
+.kv-grid-bg {
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(37, 99, 235, 0.16), transparent 40%),
+    radial-gradient(circle at 82% 18%, rgba(6, 182, 212, 0.14), transparent 38%),
+    linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 42px 42px, 42px 42px;
+}
+
+.kv-glass {
+  @apply bg-[#0B162C]/80 backdrop-blur-xl border border-slate-700/50 shadow-xl shadow-black/30;
+}
+
+.kv-card {
+  @apply bg-gradient-to-br from-[#0D1B35]/95 to-[#081226]/95 border border-slate-700/50 rounded-2xl shadow-lg shadow-black/25;
+}
+
+.kv-input {
+  @apply w-full rounded-xl bg-[#071022] border border-slate-700/70 px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400/50 transition;
+}
+
+.kv-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-cyan-500/20 hover:from-blue-500 hover:to-cyan-400 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed transition;
+}
+
+.kv-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-slate-800/80 border border-slate-700 px-4 py-2.5 text-sm font-medium text-slate-200 hover:bg-slate-700/80 hover:border-slate-600 transition;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #060d1c;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e3358;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0891b2;
+}
+
+/* Leaflet Dark Adjustments */
+.leaflet-container {
+  background: #060f21 !important;
+  font-family: 'Inter', sans-serif !important;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #0b162c !important;
+  color: #f1f5f9 !important;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
